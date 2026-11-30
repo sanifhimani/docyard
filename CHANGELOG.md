@@ -7,8 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-11-30
+
+### Added
+- `navigation.logo_link` option to change where the header logo links to (#174)
+
 ### Fixed
-- `<meta name="description">` now uses the page's frontmatter `description`, falling back to the site description
+- `<meta name="description">` now uses the page's frontmatter `description`, falling back to the site description (#173)
+- Page descriptions are now escaped in `description`, `og:description`, and `twitter:description` meta tags (#173)
 
 ## [1.4.1] - 2026-11-03
 
